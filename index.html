@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Galería de arte y ratoncitos ilustrados. Proyectos de comisiones y galería digital.">
+    <meta name="theme-color" content="#B235A2">
+    <title>Ratoncitos - Galería de Arte Digital</title>
+    <link rel="icon" href="assets/icon/icon.jpg">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" role="navigation" aria-label="Navegación principal">
+    <h1 class="logo">Ratoncitos</h1>
+    <ul class="nav-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#comisiones">Comisiones</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+    </ul>
+</nav>
+
+<!-- SECCIÓN INICIO -->
+<section id="inicio" class="seccion">
+    <h2>Galería y arte de roedores</h2>
+    <p>Proyecto dedicado a ratoncitos y a ilustración digital.</p>
+</section>
+
+<!-- SECCIÓN COMISIONES -->
+<section id="comisiones" class="seccion comisiones-seccion">
+    <div class="comisiones-header">
+        <h2>Comisiones Recientes</h2>
+        <p></p>
+    </div>
+    
+    <div class="comisiones-wrapper">
+        <div id="comisionesGaleria" class="comisiones-galeria" role="region" aria-label="Galería de comisiones">
+            <!-- JS llenará las imágenes aquí -->
+        </div>
+    </div>
+
+    <div class="comisiones-footer">
+        <button id="verMasBtn" class="btn-ver-mas">Ver Todas las Comisiones</button>
+    </div>
+</section>
+
+<!-- MODAL GALERÍA COMPLETA DE COMISIONES -->
+<div id="comisionesModal" class="comisiones-modal" role="dialog" aria-modal="true">
+    <div class="comisiones-modal-overlay"></div>
+    <div class="comisiones-modal-content">
+        <button id="cerrarComisionesModal" class="comisiones-modal-close" aria-label="Cerrar galería">✕</button>
+        <h2>Galería Completa de Comisiones</h2>
+        <div id="comisionesGridCompleta" class="comisiones-grid-completa">
+            <!-- JS llenará todas las imágenes aquí -->
+        </div>
+    </div>
+</div>
+
+<!-- SECCIÓN GALERÍA (CUADRÍCULA) -->
+<section id="galeria" class="seccion">
+    <h2>Galería de Ratoncitos</h2>
+    <p>Tus ratoncitos favoritos.</p>
+    <input 
+        type="text" 
+        id="busqueda" 
+        placeholder="Busca por nombre..."
+        aria-label="Buscador de ratoncitos"
+    >
+    <div id="galeriaContenedor" class="galeria" role="region" aria-label="Galería de ratoncitos"></div>
+</section>
+
+<!-- SECCIÓN CONTACTO -->
+<section id="contacto" class="seccion">
+    <h2>Contacto</h2>
+    <p>
+
+    </p>
+    <div class="contact-buttons">
+        <a class="btn-contact" href="https://www.instagram.com/hammylanesa/" target="_blank" rel="noopener noreferrer">
+            Instagram
+        </a>
+        <a class="btn-contact" href="https://www.paypal.com/donate/?hosted_button_id=A63CAATQ68PPL" target="_blank" rel="noopener noreferrer">
+            Apoyar
+        </a>
+    </div>
+    <p style="margin-top:20px;">Para comisiones, envía un mensaje directo con referencias, tipo de dibujo y tamaño deseado.</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>&copy; 2026 Ratoncitos. Hecho con amor para los ratoncitos.</p>
+</footer>
+
+<!-- SCRIPTS -->
+<script src="ratonesData.js" defer></script>
+<script src="comisionesData.js" defer></script>
+<script src="script.js" defer></script>
+
+</body>
+</html>

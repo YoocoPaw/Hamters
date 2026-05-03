@@ -1,0 +1,1 @@
+const RATONES = window.RATONES || [];
